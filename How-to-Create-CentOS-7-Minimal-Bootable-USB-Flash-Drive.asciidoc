@@ -1,1 +1,2 @@
-https://www.youtube.com/watch?v=3MANXtH4SUE
+[How to Create CentOS 7 Minimal Bootable USB Flash Drive](https://www.youtube.com/watch?v=3MANXtH4SUE)
+
