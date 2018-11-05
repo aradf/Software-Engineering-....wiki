@@ -4,6 +4,8 @@
 
 [How to Create a simple Make file](https://www.youtube.com/watch?v=_r7i5X0rXJk)
 
+[CentOS6 Setting up and installing from a USB drive using a Windows 7 PC](https://www.youtube.com/watch?v=Yl6FOgw4y5s)
+
 
 
 
