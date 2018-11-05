@@ -6,6 +6,10 @@
 
 [CentOS6 Setting up and installing from a USB drive using a Windows 7 PC](https://www.youtube.com/watch?v=Yl6FOgw4y5s)
 
+[Install Ubuntu Linux using a bootable USB Flash Drive on any Computer](https://www.youtube.com/watch?v=lIF8e_5F9B4)
+
+
+
 
 
 
