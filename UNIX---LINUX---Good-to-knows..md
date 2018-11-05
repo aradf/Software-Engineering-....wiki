@@ -8,6 +8,10 @@
 
 [Install Ubuntu Linux using a bootable USB Flash Drive on any Computer](https://www.youtube.com/watch?v=lIF8e_5F9B4)
 
+[Fedora 20 Linux: Create bootable USB Device to Install Fedora Linux or Run Live ](https://www.youtube.com/watch?v=pbm_VfA7Qps)
+
+
+
 
 
 
