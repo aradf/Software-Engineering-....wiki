@@ -14,6 +14,9 @@
 
 [Multithreading Using Posix In C Language And Ubuntu](https://www.youtube.com/watch?v=UqTirRXe8vw)
 
+[Sockets Tutorial](http://www.linuxhowtos.org/C_C++/socket.htm)
+
+
 
 
 
