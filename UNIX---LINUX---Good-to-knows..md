@@ -16,6 +16,8 @@
 
 [Sockets Tutorial](http://www.linuxhowtos.org/C_C++/socket.htm)
 
+[debugging c++ with gdb in visual studio code](https://www.youtube.com/watch?v=agBOQ3SI4R0)
+
 
 
 
