@@ -20,7 +20,7 @@
 
 [debugging c++ with gdb in visual studio code 2](https://www.youtube.com/watch?v=QbWe-qHEOfc)
 
-
+[Install QT Creator](https://www.youtube.com/watch?v=KwOLqfyQ7TU)
 
 
 
