@@ -22,6 +22,8 @@
 
 [Install QT Creator](https://www.youtube.com/watch?v=KwOLqfyQ7TU)
 
+[Install Python and VS code](https://www.youtube.com/watch?v=dNFgRUD2w68)
+
 
 
 
