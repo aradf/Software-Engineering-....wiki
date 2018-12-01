@@ -24,6 +24,10 @@
 
 [Install Python and VS code](https://www.youtube.com/watch?v=dNFgRUD2w68)
 
+[Install GCC & set up VS code GDB](https://www.youtube.com/watch?v=DIw02CaEusY)
+
+
+
 
 
 
