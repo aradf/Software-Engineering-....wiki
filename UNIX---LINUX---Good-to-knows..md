@@ -26,6 +26,7 @@
 
 [Install GCC & set up VS code GDB](https://www.youtube.com/watch?v=DIw02CaEusY)
 
+[Data fitting with Matlab](https://www.youtube.com/watch?v=Zo3HhVVnsTM)
 
 
 
