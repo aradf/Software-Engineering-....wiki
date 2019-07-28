@@ -32,7 +32,9 @@
 
 [SystemD utility Ubuntu](https://www.youtube.com/watch?v=AtEqbYTLHfs)
 
-[LibUSB example] (https://www.youtube.com/watch?v=If7qsVvkIH0)
+[LibUSB example](https://www.youtube.com/watch?v=If7qsVvkIH0)
+
+
 
 
 
