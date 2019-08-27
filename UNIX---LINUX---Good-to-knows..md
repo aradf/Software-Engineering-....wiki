@@ -40,4 +40,4 @@
 
 [MAPLAB IDE for PIC18 Family](https://www.youtube.com/watch?v=-lhH_loyOhc&list=PL0F54805E3165D763&index=2)
 
-
+[mount NFS server on Ubuntu](https://vitux.com/install-nfs-server-and-client-on-ubuntu/)
