@@ -10,4 +10,4 @@
 
 [Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
 
-[CPP and STD references](https://en.cppreference.com/w/cpp)
+[CPP and Standard Library references](https://en.cppreference.com/w/cpp)
