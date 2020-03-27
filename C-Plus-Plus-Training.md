@@ -7,3 +7,7 @@
 [UML online Tool](http://plantuml.com/class-diagram)
 
 [Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
+
+[Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
+
+[CPP and STD references](https://en.cppreference.com/w/cpp)
