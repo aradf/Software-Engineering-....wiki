@@ -10,7 +10,7 @@
 
 [Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
 
-[CPP and Standard Library references](https://en.cppreference.com/w/cpp)
+[Standard Template Library references](https://en.cppreference.com/w/cpp)
 
 [C plus Plus Training ](http://www.cplusplus.com/doc/tutorial/)
 
