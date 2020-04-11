@@ -13,3 +13,6 @@
 [CPP and Standard Library references](https://en.cppreference.com/w/cpp)
 
 [C plus Plus Training ](http://www.cplusplus.com/doc/tutorial/)
+
+[Design System Elevators](https://medium.com/system-designing-interviews/design-a-elevator-system-fc5832ca0b8b)
+
