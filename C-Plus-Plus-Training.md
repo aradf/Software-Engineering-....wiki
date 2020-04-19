@@ -4,8 +4,6 @@
 
 [Linker Errors Information](https://www.youtube.com/watch?v=H4s55GgAg0I)
 
-[UML online Tool](http://plantuml.com/class-diagram)
-
 [Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
 
 [Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
@@ -20,4 +18,4 @@
 
 [C to assembly](https://godbolt.org/)
 
-[Plant UML](http://www.plantuml.com)
+[Plant UML - online Tool](http://plantuml.com/class-diagram)
