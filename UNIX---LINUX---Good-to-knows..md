@@ -30,13 +30,6 @@
 
 [How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10/Win 8](https://www.youtube.com/watch?v=QbmRXJJKsvs)
 
-[SystemD utility Ubuntu](https://www.youtube.com/watch?v=AtEqbYTLHfs)
-
-[LibUSB example](https://www.youtube.com/watch?v=If7qsVvkIH0)
-
-[C to assembly](https://godbolt.org/)
-
-[Plant UML](http://www.plantuml.com)
 
 [MAPLAB IDE for PIC18 Family](https://www.youtube.com/watch?v=-lhH_loyOhc&list=PL0F54805E3165D763&index=2)
 
