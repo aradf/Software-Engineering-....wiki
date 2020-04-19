@@ -2,7 +2,7 @@
 
 [C Plus Plus Traing](http://www.cplusplus.com/)
 
-[Linker Errors Information](https://www.youtube.com/watch?v=H4s55GgAg0I)
+[Linker Errors Info](https://www.youtube.com/watch?v=H4s55GgAg0I)
 
 [Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
 
