@@ -16,3 +16,10 @@
 
 [Design System Elevators](https://medium.com/system-designing-interviews/design-a-elevator-system-fc5832ca0b8b)
 
+[SystemD utility Ubuntu](https://www.youtube.com/watch?v=AtEqbYTLHfs)
+
+[LibUSB example](https://www.youtube.com/watch?v=If7qsVvkIH0)
+
+[C to assembly](https://godbolt.org/)
+
+[Plant UML](http://www.plantuml.com)
