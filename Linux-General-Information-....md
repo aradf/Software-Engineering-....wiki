@@ -26,8 +26,6 @@
 
 [Install GCC & set up VS code GDB](https://www.youtube.com/watch?v=DIw02CaEusY)
 
-[Data fitting with Matlab](https://www.youtube.com/watch?v=Zo3HhVVnsTM)
-
 [How to Install Ubuntu 18.04 LTS on VirtualBox in Windows 10/Win 8](https://www.youtube.com/watch?v=QbmRXJJKsvs)
 
 [MAPLAB IDE for PIC18 Family](https://www.youtube.com/watch?v=-lhH_loyOhc&list=PL0F54805E3165D763&index=2)
