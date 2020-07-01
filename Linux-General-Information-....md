@@ -16,10 +16,6 @@
 
 [Sockets Tutorial](http://www.linuxhowtos.org/C_C++/socket.htm)
 
-[debugging c++ with gdb in visual studio code 1](https://www.youtube.com/watch?v=agBOQ3SI4R0)
-
-[debugging c++ with gdb in visual studio code 2](https://www.youtube.com/watch?v=QbWe-qHEOfc)
-
 [Install QT Creator](https://www.youtube.com/watch?v=KwOLqfyQ7TU)
 
 [Install Python and VS code](https://www.youtube.com/watch?v=dNFgRUD2w68)
