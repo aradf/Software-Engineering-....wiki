@@ -28,4 +28,6 @@
 
 [mount NFS server on Ubuntu](https://vitux.com/install-nfs-server-and-client-on-ubuntu/)
 
+[Setting up SSH](https://www.youtube.com/watch?v=n9QBoXKot40)
+
 [VS-Code Git Config](https://www.youtube.com/watch?v=F2DBSH2VoHQ)
