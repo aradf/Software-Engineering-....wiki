@@ -31,3 +31,5 @@
 [Setting up SSH](https://www.youtube.com/watch?v=n9QBoXKot40)
 
 [VS-Code Git Config](https://www.youtube.com/watch?v=F2DBSH2VoHQ)
+
+[Linux bash script](https://www.youtube.com/watch?v=OO2Avn1g5Tw)
