@@ -25,3 +25,5 @@
 [Assembly Code Visualizer: Compiler Explorer C++](https://gcc.godbolt.org/)
 
 [Assembly Code Visualizer: Compiler Explorer ANSI C ](https://godbolt.org/)
+
+[Scoped Guard Class](https://www.youtube.com/watch?v=iNuTwvD6ciI)
