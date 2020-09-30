@@ -34,4 +34,4 @@
 
 [Linux shell script (1)](https://www.youtube.com/watch?v=OO2Avn1g5Tw)
 
-[Linux shell script (2)] (https://www.youtube.com/watch?v=M6sPYzHhask&list=PL7B7FA4E693D8E790&index=26)
+[Linux shell script (2)](https://www.youtube.com/watch?v=M6sPYzHhask&list=PL7B7FA4E693D8E790&index=26)
