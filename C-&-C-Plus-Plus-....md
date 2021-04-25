@@ -4,6 +4,8 @@
 
 [Linker Errors ...](https://www.youtube.com/watch?v=H4s55GgAg0I)
 
+[Compiler issues](https://www.youtube.com/watch?v=3tIqpEmWMLI)
+
 [Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
 
 [Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
