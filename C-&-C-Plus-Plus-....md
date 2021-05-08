@@ -31,3 +31,5 @@
 [Scoped Guard Class](https://www.youtube.com/watch?v=iNuTwvD6ciI)
 
 [Doxygen](https://www.youtube.com/watch?v=44Ja2X_fzv4)
+
+[Pointer's arithmetic](https://www.youtube.com/watch?v=zuegQmMdy8M)
