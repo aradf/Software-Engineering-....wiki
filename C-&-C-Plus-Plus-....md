@@ -33,3 +33,5 @@
 [Doxygen](https://www.youtube.com/watch?v=44Ja2X_fzv4)
 
 [Pointer's arithmetic](https://www.youtube.com/watch?v=zuegQmMdy8M)
+
+[Semaphores & Mutex.](https://www.youtube.com/watch?v=KZU4ANBoLTY&list=PLrWfHqCHBgVJ4jPMXnv2tbB6zg5uegbc3&index=4)
