@@ -9,3 +9,5 @@
 [BCM-2835](https://www.airspayce.com/mikem/bcm2835/)
 
 [C Programming on RPi](https://www.youtube.com/watch?v=qzFC9ShNJYs&list=PL-6WIzdGN7xQdIvyCtQUhmflKNsidxfwX&index=7)
+
+[ARM Cortex-A53 CPU](https://developer.arm.com/documentation/#sort=relevancy)
