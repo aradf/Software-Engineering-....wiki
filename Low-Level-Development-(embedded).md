@@ -11,3 +11,5 @@
 [C Programming on RPi](https://www.youtube.com/watch?v=qzFC9ShNJYs&list=PL-6WIzdGN7xQdIvyCtQUhmflKNsidxfwX&index=7)
 
 [ARM Cortex-A53 CPU](https://developer.arm.com/documentation/#sort=relevancy)
+
+[gnu-arm-toolchain](https://embeddedinventor.com/a-complete-beginners-guide-to-the-gnu-arm-toolchain-part-1/)
