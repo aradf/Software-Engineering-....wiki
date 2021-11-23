@@ -13,3 +13,5 @@
 [ARM Cortex-A53 CPU](https://developer.arm.com/documentation/#sort=relevancy)
 
 [gnu-arm-toolchain](https://embeddedinventor.com/a-complete-beginners-guide-to-the-gnu-arm-toolchain-part-1/)
+
+[RPI Serial Connection](https://elinux.org/RPi_Serial_Connection)
