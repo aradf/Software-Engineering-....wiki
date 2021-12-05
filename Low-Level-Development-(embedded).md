@@ -10,7 +10,7 @@
 
 [C Programming on RPi](https://www.youtube.com/watch?v=qzFC9ShNJYs&list=PL-6WIzdGN7xQdIvyCtQUhmflKNsidxfwX&index=7)
 
-[ARM Cortex-A53 Docu](https://developer.arm.com/documentation/#sort=relevancy)
+[ARM Cortex-A53 Doc](https://developer.arm.com/documentation/#sort=relevancy)
 
 [BCM2835 ARM Doc](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
 
