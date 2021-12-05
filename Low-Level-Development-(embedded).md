@@ -1,16 +1,16 @@
-[Raspberry Pi Bare Metal Development](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
+[Embedded Bare Metal Dev rasp. pi](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
 
-[NE555 and Raspberry pi](https://learn.sunfounder.com/lesson-9-ne555/)
+[NE555 Timer and rasp. pi](https://learn.sunfounder.com/lesson-9-ne555/)
 
 [RPi Serial connection](https://elinux.org/RPi_Serial_Connection)
 
 [Wiring RPi](http://wiringpi.com/)
 
-[BCM-2835](https://www.airspayce.com/mikem/bcm2835/)
+[C-Lib for BCM-2835 doc](https://www.airspayce.com/mikem/bcm2835/)
 
 [C Programming on RPi](https://www.youtube.com/watch?v=qzFC9ShNJYs&list=PL-6WIzdGN7xQdIvyCtQUhmflKNsidxfwX&index=7)
 
-[ARM Cortex-A53 Doc](https://developer.arm.com/documentation/#sort=relevancy)
+[ARM developer Cortex ](https://developer.arm.com/documentation/#sort=relevancy)
 
 [BCM2835 ARM Doc](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
 
