@@ -20,7 +20,9 @@
 
 [gnu-arm-toolchain](https://embeddedinventor.com/a-complete-beginners-guide-to-the-gnu-arm-toolchain-part-1/)
 
-[freeRTOS](https://www.freertos.org/Documentation/RTOS_book.html)
+[freeRTOS Main page](https://www.freertos.org)
+
+[freeRTOS documents](https://www.freertos.org/Documentation/RTOS_book.html)
 
 [freeRTOS Training](https://www.youtube.com/watch?v=F321087yYy4)
 
