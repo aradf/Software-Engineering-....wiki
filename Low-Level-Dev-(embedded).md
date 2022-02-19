@@ -26,3 +26,4 @@
 
 [freeRTOS Training](https://www.youtube.com/watch?v=F321087yYy4)
 
+[freeRTOS & STM32F...](https://www.youtube.com/watch?v=7efj3bJbGbk&list=PLEfMFrwVdbPYzMgeaLiFRb4ogjV8m3lt6)
