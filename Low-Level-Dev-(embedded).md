@@ -20,6 +20,8 @@
 
 [gnu-arm-toolchain](https://embeddedinventor.com/a-complete-beginners-guide-to-the-gnu-arm-toolchain-part-1/)
 
+[CMSIS-RTOS2] (https://www.keil.com/pack/doc/CMSIS/RTOS2/html/index.html)
+
 [freeRTOS Main page](https://www.freertos.org)
 
 [freeRTOS documents](https://www.freertos.org/Documentation/RTOS_book.html)
