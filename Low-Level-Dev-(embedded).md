@@ -33,3 +33,5 @@
 [freeRTOS & Udemy](https://www.udemy.com/)
 
 [STMicro ...](https://www.st.com/cas/login?service=https://my.st.com/)
+
+[godbolt.org/](https://godbolt.org/)
