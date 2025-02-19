@@ -1,3 +1,5 @@
+[Design Pattern for Embedded C](https://www.youtube.com/watch?v=S0ODfxXe2UU)
+
 [Embedded Bare Metal Dev rasp. pi](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
 
 [NE555 Timer and rasp. pi](https://learn.sunfounder.com/lesson-9-ne555/)
