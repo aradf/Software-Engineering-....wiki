@@ -1,4 +1,4 @@
-[Design Pattern for Embedded System in C](Design Patterns for Embedded Systems in C)
+[Design Pattern for Embedded System in C](https://www.geeksforgeeks.org/design-patterns-for-embedded-systems-in-c/)
 
 [Design Pattern for Embedded System in C YouTube](https://www.youtube.com/watch?v=24SfZZnwPBs&list=PLB4fC0wRHT9WM4RK_todGfy4DBTyY0dQB)
 
