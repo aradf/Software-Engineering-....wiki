@@ -1,4 +1,6 @@
-[Design Pattern for Embedded C](https://www.youtube.com/watch?v=S0ODfxXe2UU)
+[Design Pattern for Embedded System in C](Design Patterns for Embedded Systems in C)
+
+[Design Pattern for Embedded System in C YouTube] (https://www.youtube.com/watch?v=24SfZZnwPBs&list=PLB4fC0wRHT9WM4RK_todGfy4DBTyY0dQB)
 
 [Embedded Bare Metal Dev rasp. pi](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
 
