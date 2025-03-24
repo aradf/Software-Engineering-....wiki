@@ -8,8 +8,6 @@
 
 [Compiler issues](https://www.youtube.com/watch?v=3tIqpEmWMLI)
 
-[Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
-
 [Data Structures & Algorithm](https://www.geeksforgeeks.org/binary-search/)
 
 [Standard Template Library references](https://en.cppreference.com/w/cpp)
@@ -37,3 +35,5 @@
 [Pointer's arithmetic](https://www.youtube.com/watch?v=zuegQmMdy8M)
 
 [Semaphores & Mutex.](https://www.youtube.com/watch?v=KZU4ANBoLTY&list=PLrWfHqCHBgVJ4jPMXnv2tbB6zg5uegbc3&index=4)
+
+[Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
