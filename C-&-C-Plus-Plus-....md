@@ -2,6 +2,8 @@
 
 [Using Libraries in C++ Static Linking ](https://www.youtube.com/watch?v=or1dAmUO8k0)
 
+[Add a library in CMake](https://www.youtube.com/watch?v=abuCXC3t6eQ)
+
 [C Plus Plus ...](http://www.cplusplus.com/)
 
 [Linker Errors ...](https://www.youtube.com/watch?v=H4s55GgAg0I)
