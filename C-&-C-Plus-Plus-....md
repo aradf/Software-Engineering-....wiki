@@ -1,5 +1,7 @@
 [Tektronix Oscilloscope](https://www.youtube.com/watch?v=sG13N3v9kRE)
 
+[Using Libraries in C++ Static Linking ](https://www.youtube.com/watch?v=or1dAmUO8k0)
+
 [C Plus Plus ...](http://www.cplusplus.com/)
 
 [Linker Errors ...](https://www.youtube.com/watch?v=H4s55GgAg0I)
