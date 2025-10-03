@@ -36,6 +36,4 @@
 
 [Pointer's arithmetic](https://www.youtube.com/watch?v=zuegQmMdy8M)
 
-[Semaphores & Mutex.](https://www.youtube.com/watch?v=KZU4ANBoLTY&list=PLrWfHqCHBgVJ4jPMXnv2tbB6zg5uegbc3&index=4)
-
-[Mutex & semaphore](https://medium.com/@nonuruzun/synchronization-in-c-e2eff50f1c44)
+[Socket Programming in C - Multi Threaded + Multiple Users](https://www.youtube.com/watch?v=KEiur5aZnIM&t=2434s)
