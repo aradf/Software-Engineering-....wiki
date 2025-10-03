@@ -14,13 +14,9 @@
 
 [Standard Template Library references](https://en.cppreference.com/w/cpp)
 
-[Design System Elevators](https://medium.com/system-designing-interviews/design-a-elevator-system-fc5832ca0b8b)
-
 [SystemD utility Ubuntu](https://www.youtube.com/watch?v=AtEqbYTLHfs)
 
 [LibUSB example](https://www.youtube.com/watch?v=If7qsVvkIH0)
-
-[Plant UML - online Tool](http://plantuml.com/class-diagram)
 
 [debugging c++ with gdb in visual studio code 1](https://www.youtube.com/watch?v=agBOQ3SI4R0)
 
