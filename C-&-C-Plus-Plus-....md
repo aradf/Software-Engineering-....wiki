@@ -30,6 +30,8 @@
 
 [Doxygen](https://www.youtube.com/watch?v=44Ja2X_fzv4)
 
+[Overleaf LaText](https://www.overleaf.com/project/6984b06850289869986f8644)
+
 [Pointer's arithmetic](https://www.youtube.com/watch?v=zuegQmMdy8M)
 
 [Socket Programming in C - Multi Threaded + Multiple Users](https://www.youtube.com/watch?v=KEiur5aZnIM&t=2434s)
