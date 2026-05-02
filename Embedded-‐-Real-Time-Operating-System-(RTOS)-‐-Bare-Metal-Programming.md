@@ -4,6 +4,8 @@
 
 [Embedded Bare Metal Dev rasp. pi](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
 
+[Test Equipment: Oscilliscope](https://www.youtube.com/playlist?list=PL2XuMA5AwNUznkBE46tcZAF3p5Edxgm-z)
+
 [NE555 Timer and rasp. pi](https://learn.sunfounder.com/lesson-9-ne555/)
 
 [RPi Serial connection](https://elinux.org/RPi_Serial_Connection)
