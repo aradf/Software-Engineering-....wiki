@@ -1,7 +1,3 @@
-[Design Pattern for Embedded C Geeksforgeeks](https://www.geeksforgeeks.org/design-patterns-for-embedded-systems-in-c/)
-
-[Design Pattern for Embedded C YouTube](https://www.youtube.com/watch?v=24SfZZnwPBs&list=PLB4fC0wRHT9WM4RK_todGfy4DBTyY0dQB)
-
 [Embedded Bare Metal Dev rasp. pi](https://www.youtube.com/watch?v=pd9AVmcRc6U&list=PLVxiWMqQvhg9FCteL7I0aohj1_YiUx1x8)
 
 [Test Equipment: Oscilliscope](https://www.youtube.com/playlist?list=PL2XuMA5AwNUznkBE46tcZAF3p5Edxgm-z)
@@ -12,15 +8,7 @@
 
 [Wiring RPi](http://wiringpi.com/)
 
-[C-Lib for BCM-2835 doc](https://www.airspayce.com/mikem/bcm2835/)
-
-[C Programming on RPi](https://www.youtube.com/watch?v=qzFC9ShNJYs&list=PL-6WIzdGN7xQdIvyCtQUhmflKNsidxfwX&index=7)
-
 [ARM developer Cortex ](https://developer.arm.com/documentation/#sort=relevancy)
-
-[BCM2835 ARM Doc](https://www.raspberrypi.org/app/uploads/2012/02/BCM2835-ARM-Peripherals.pdf)
-
-[BCM2835 Data Sheet Errata](https://elinux.org/BCM2835_datasheet_errata)
 
 [gnu-arm-toolchain](https://embeddedinventor.com/a-complete-beginners-guide-to-the-gnu-arm-toolchain-part-1/)
 
